@@ -1,7 +1,6 @@
 # UnlimDash-Arcade_Game
-Little endless arcade game on python
-In this game your goal is just to let the white ball pass by black ones
-I found one bug in this game. If u will spam clicks black balls will stay in one place(not at all, they will move but not in such big distance)
-Also your highscore from your last session will be saved in record.csv
-But one - in this game is if you restart your game session it will reset your highscore to 0, but CSV file will save it.
-Have fun with this peace of game XD.
+Little endless arcade game on python.
+Guide the white ball along the cross, pick up the dots and don't touch the black balls.
+A click only counts when the ball is back in the center, so spam-clicking can't freeze the black balls.
+Your best score is saved in `records/records.csv` and loaded the next time you play.
+Have fun with this piece of game XD.
